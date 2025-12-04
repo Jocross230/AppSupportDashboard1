@@ -1,0 +1,219 @@
+[
+  {
+    "ContainingType": "AppSupportDashboard1.Controllers.RetailUserProfileController",
+    "Method": "DeleteByAccount",
+    "RelativePath": "api/RetailUserProfile/Delete-by-Account",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "AppSupportDashboard1.Model.DTOs.TokenDeleteDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AppSupportDashboard1.Controllers.RetailUserProfileController",
+    "Method": "DisableAccount",
+    "RelativePath": "api/RetailUserProfile/Disable-Account",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "AppSupportDashboard1.Model.DTOs.AccountDisableDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AppSupportDashboard1.Controllers.RetailUserProfileController",
+    "Method": "EnableAccount",
+    "RelativePath": "api/RetailUserProfile/Enable_Account",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "AppSupportDashboard1.Model.DTOs.RetailUserResetDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AppSupportDashboard1.Controllers.RetailUserProfileController",
+    "Method": "ResetProfile",
+    "RelativePath": "api/RetailUserProfile/Fixing-Limit(reset-profile",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "AppSupportDashboard1.Model.DTOs.RetailUserResetDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AppSupportDashboard1.Controllers.RetailUserProfileController",
+    "Method": "ResetTries",
+    "RelativePath": "api/RetailUserProfile/Reset-Tries",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "AppSupportDashboard1.Model.DTOs.RetailUserResetDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AppSupportDashboard1.Controllers.RetailUserProfileController",
+    "Method": "ResetTryCount",
+    "RelativePath": "api/RetailUserProfile/Reset-Trycount",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "AppSupportDashboard1.Model.DTOs.TokenResetDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AppSupportDashboard1.Controllers.RetailUserProfileController",
+    "Method": "ResetDevice",
+    "RelativePath": "api/RetailUserProfile/Unregistered-Device(reset-device)",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "AppSupportDashboard1.Model.DTOs.RetailUserResetDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AppSupportDashboard1.Controllers.RetailUserProfileController",
+    "Method": "UpdateLimit",
+    "RelativePath": "api/RetailUserProfile/Update-Limit",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "AppSupportDashboard1.Model.DTOs.RexceptionLimitUpdateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "AppSupportDashboard1.Model.DTOs.QueryResultDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "AppSupportDashboard1.Model.DTOs.QueryResultDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "AppSupportDashboard1.Controllers.RetailUserProfileController",
+    "Method": "UpdateAccount",
+    "RelativePath": "api/RetailUserProfile/Update-User-Account",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "AppSupportDashboard1.Model.DTOs.RetailUserAccountUpdateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "AppSupportDashboard1.Model.DTOs.QueryResultDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "AppSupportDashboard1.Model.DTOs.QueryResultDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "AppSupportDashboard1.Controllers.RetailUserProfileController",
+    "Method": "UpdateProfile",
+    "RelativePath": "api/RetailUserProfile/Update-User-Profile",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "AppSupportDashboard1.Model.DTOs.RetailUserProfileUpdateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "AppSupportDashboard1.Model.DTOs.QueryResultDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "AppSupportDashboard1.Model.DTOs.QueryResultDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  }
+]
